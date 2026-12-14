@@ -34,3 +34,6 @@ python3 run_nlloc_ridgecrest.py
 
 ## License
 GNU General Public License v3.0 (GPL-3.0) — aligned with `alomax/NonLinLoc`.
+
+## Interactive 3D Browser Map
+Open [`ridgecrest_3d_quake_map.html`](ridgecrest_3d_quake_map.html) offline in any browser (zero external dependencies) to scrub through the July 2019 Ridgecrest M6.4 → M7.1 earthquake swarm in 3D, toggle **Clean vs. 20% Corrupted AI Picks vs. USGS**, and inspect 68% EDT error ellipses.
